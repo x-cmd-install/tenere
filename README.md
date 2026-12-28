@@ -36,22 +36,22 @@ Total: **1,795** lines of code across **22** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 691 · **Forks**: 34 · **Open issues**: 35 · **Contributors**: 10
+- **Stars**: 691 · **Forks**: 35 · **Open issues**: 36 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 21 · **Open PRs**: 2 · **Closed issues**: 25 · **Open issues**: 10 · **Commits**: 208
+- **Releases**: 14 · **Merged PRs**: 21 · **Open PRs**: 3 · **Closed issues**: 25 · **Open issues**: 11 · **Commits**: 208
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-28 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-28 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-30 | 0 | 0 | 1 | 1 | 1 | 0 |
-| 360d | 2026-01-01 | 0 | 0 | 2 | 2 | 1 | 4 |
-| last720d | 2025-01-06 | 1 | 3 | 2 | 5 | 3 | 11 |
+| 30d | 2026-11-28 | 0 | 0 | 2 | 0 | 1 | 0 |
+| last60d | 2026-10-29 | 0 | 0 | 2 | 0 | 1 | 0 |
+| 90d | 2026-09-29 | 0 | 0 | 2 | 0 | 1 | 0 |
+| last180d | 2026-07-01 | 0 | 0 | 2 | 1 | 2 | 0 |
+| 360d | 2026-01-02 | 0 | 0 | 3 | 2 | 2 | 4 |
+| last720d | 2025-01-07 | 1 | 2 | 3 | 5 | 4 | 11 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for tenere lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:34:23Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:11:16Z._
